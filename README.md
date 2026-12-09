@@ -1,52 +1,63 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:e8ddd4,50:d4c5b8,100:c2b0a2&height=200&section=header&text=anita%20zahara&fontSize=45&fontColor=3a2f27&fontAlignY=45&desc=frontend%20developer%20%C2%B7%20vue%20lover%20%C2%B7%20pixel%20perfectionist&descSize=14&descAlignY=65&descColor=7a6558" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD66B,50:FF8FB8,100:5BB5FF&height=230&section=header&text=Anita%20Zahara&fontSize=56&fontColor=1F2A44&fontAlignY=38&desc=Mobile%20%26%20Web%20Developer&descSize=20&descAlignY=60&descColor=1F2A44&animation=fadeIn" alt="Anita Zahara – Mobile & Web Developer" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Baloo+2&weight=700&size=24&pause=1200&color=1F2A44&center=true&vCenter=true&width=560&height=40&lines=Hi+there!+%F0%9F%91%8B;I+build+Android+apps+with+Kotlin+%2B+Compose;I+build+web+apps+with+Vue+3+%2B+Tailwind;Clear%2C+fast%2C+and+fun+to+use" alt="Typing animation" />
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Georgia&size=18&pause=1000&color=7a6558&center=true&vCenter=true&width=500&lines=Hello+there!+%F0%9F%8C%B8;Vue.js+%26+TypeScript+enthusiast;Turning+designs+into+reality+%E2%9C%A8;One+commit+a+day+keeps+bugs+away+%F0%9F%90%9B)](https://git.io/typing-svg)
+<a href="https://anitazaharaa.github.io"><img src="https://img.shields.io/badge/Portfolio-1F2A44?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="mailto:anitazaharaa@gmail.com"><img src="https://img.shields.io/badge/Email-FFD66B?style=for-the-badge&logo=gmail&logoColor=1F2A44" alt="Email" /></a>
+<a href="https://github.com/anitazaharaa"><img src="https://img.shields.io/badge/GitHub-5BB5FF?style=for-the-badge&logo=github&logoColor=1F2A44" alt="GitHub" /></a>
+
+</div>
 
 <br/>
 
-```ts
-const anita = {
-  name: "Anita Zahara",
-  role: "Frontend Developer",
-  loves: ["Vue.js", "TypeScript", "clean UI", "iced coffee ☕"],
-  currently: "building things that look good & work well",
-};
-```
+## About me
+
+I'm a mobile and web developer from Majalengka, Jawa Barat. I like turning ideas into apps that people find easy to use, from health-center information systems to a cashier app built with Jetpack Compose.
+
+Open to work together, especially on a website or an app. Say hi at **anitazaharaa@gmail.com**.
 
 <br/>
 
-🛠️ tools & stack
+## Tools I use
 
-<img src="https://skillicons.dev/icons?i=vue,ts,vscode,github,gitlab,chrome&theme=light&perline=6" />
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=kotlin,androidstudio,vue,tailwind,ts,js,git,github,vscode&theme=light&perline=9" alt="Tech stack" />
+
+</div>
 
 <br/>
 
-📊 github stats
+## Featured projects
 
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=anitazaharaa&show_icons=true&count_private=true&title_color=7a6558&text_color=5a4438&icon_color=b8a090&bg_color=f5f0eb&border_color=d4c5b8&border_radius=15" height="150"/>
+| | |
+|---|---|
+| **Sirekap**<br/>Work program management for community health centers: proposals, accountability reports, budgets, and monitoring. | **BaliSnap**<br/>Image detection app that identifies Balinese attractions and dishes, with short cultural notes and nearby places. |
+| **AntikFinder**<br/>Marketplace website for buying and selling antiques, with origin, history, and authenticity details. | **PosKasirApp**<br/>Android cashier app built with Jetpack Compose: product list, cart, and online payment. |
+| **SiUMKM**<br/>Web app that records and reports revenue data for each MSME in Tasikmalaya Regency. | **More on my portfolio**<br/>See every project, certificate, and publication at [anitazaharaa.github.io](https://anitazaharaa.github.io/#projects). |
+
+<br/>
+
+## GitHub stats
+
+<div align="center">
+
+<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=anitazaharaa&show_icons=true&count_private=true&hide_border=false&title_color=1F2A44&text_color=1F2A44&icon_color=5BB5FF&bg_color=FFFFFF&border_color=FFD66B&border_radius=24" height="165" alt="GitHub stats" />
 &nbsp;
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=anitazaharaa&layout=compact&title_color=7a6558&text_color=5a4438&bg_color=f5f0eb&border_color=d4c5b8&border_radius=15&langs_count=4" height="150"/>
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=anitazaharaa&background=f5f0eb&border=d4c5b8&ring=b8a090&fire=c2b0a2&currStreakNum=5a4438&sideNums=5a4438&currStreakLabel=7a6558&sideLabels=7a6558&dates=9e8878&border_radius=15" />
-
-<br/>
-
-🌙 random dev quote
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=anitazaharaa&style=flat-square&color=b8a090&label=profile+views" />
+<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=anitazaharaa&layout=compact&langs_count=5&title_color=1F2A44&text_color=1F2A44&bg_color=FFFFFF&border_color=FF8FB8&border_radius=24" height="165" alt="Top languages" />
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:c2b0a2,50:d4c5b8,100:e8ddd4&height=100&section=footer" />
+<img src="https://streak-stats.demolab.com?user=anitazaharaa&background=FFFFFF&border=5BB5FF&ring=FF8FB8&fire=FFD66B&currStreakNum=1F2A44&sideNums=1F2A44&currStreakLabel=1F2A44&sideLabels=1F2A44&dates=5A6785&stroke=FFD66B&border_radius=24" alt="Contribution streak" />
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=anitazaharaa&style=for-the-badge&color=FF8FB8&label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5BB5FF,50:FF8FB8,100:FFD66B&height=110&section=footer" alt="" width="100%" />
