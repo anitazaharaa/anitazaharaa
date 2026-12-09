@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD66B,50:FF8FB8,100:5BB5FF&height=230&section=header&text=Anita%20Zahara&fontSize=56&fontColor=1F2A44&fontAlignY=38&desc=Mobile%20%26%20Web%20Developer&descSize=20&descAlignY=60&descColor=1F2A44&animation=fadeIn" alt="Anita Zahara – Mobile & Web Developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD66B,50:FF8FB8,100:5BB5FF&height=230&section=header&text=Anita%20Zahara&fontSize=56&fontColor=1F2A44&fontAlignY=38&desc=Mobile%20and%20Web%20Developer&descSize=20&descAlignY=60&descColor=1F2A44&animation=fadeIn" alt="Anita Zahara – Mobile & Web Developer" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Baloo+2&weight=700&size=24&pause=1200&color=1F2A44&center=true&vCenter=true&width=560&height=40&lines=Hi+there!+%F0%9F%91%8B;I+build+Android+apps+with+Kotlin+%2B+Compose;I+build+web+apps+with+Vue+3+%2B+Tailwind;Clear%2C+fast%2C+and+fun+to+use" alt="Typing animation" />
 
