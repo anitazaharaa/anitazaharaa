@@ -45,9 +45,8 @@ In my first year here I have built four systems for the company, all with Vue.js
 | | |
 |---|---|
 | **Sirekap**<br/>Work program management for community health centers: proposals, accountability reports, budgets, and monitoring. | **BaliSnap**<br/>Image detection app that identifies Balinese attractions and dishes, with short cultural notes and nearby places. |
-| **Clinic System** *(PT Home Well Indonesia)*<br/>Internal clinic system for the company, built with Vue.js. |
-| **Recruitment System** *(PT Home Well Indonesia)*<br/>Recruitment platform built with Vue.js. Live at [recruitment.zucca-id.com](https://recruitment.zucca-id.com). | **Security System** *(PT Home Well Indonesia)*<br/>Internal security system for the company, built with Vue.js. |
-| **Company Profile Website** *(PT Home Well Indonesia)*<br/>Official company website built with Vue.js. Live at [zucca-id.com](https://zucca-id.com). | **More on my portfolio**<br/>See every project, certificate, and publication at [anitazaharaa.github.io](https://anitazaharaa.github.io/#projects). |
+| **Clinic System** *(PT Home Well Indonesia)*<br/>Internal clinic system for the company, built with Vue.js. | **Recruitment System** *(PT Home Well Indonesia)*<br/>Recruitment platform built with Vue.js. Live at [recruitment.zucca-id.com](https://recruitment.zucca-id.com). 
+| **Security System** *(PT Home Well Indonesia)*<br/>Internal security system for the company, built with Vue.js. | **Company Profile Website** *(PT Home Well Indonesia)*<br/>Official company website built with Vue.js. Live at [zucca-id.com](https://zucca-id.com). | **More on my portfolio**<br/>See every project, certificate, and publication at [anitazaharaa.github.io](https://anitazaharaa.github.io/#projects). |
 
 <br/>
 
